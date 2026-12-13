@@ -8,7 +8,8 @@ Ce dépôt est **Blindage** : un kit de consignes (Markdown) et d'exemples de co
 
 - `skills/blindage/` — le kit complet (c'est ce dossier qui est copié chez les utilisateurs) : `SKILL.md`, `CHECKLIST.md`, `modules/`, `templates/`, `examples/`, `integrations/`.
 - `.claude-plugin/` — manifestes du plugin et du marketplace Claude Code.
-- `README.md` / `README.en.md` — documentation.
+- `README.md` — documentation.
+- Version anglaise : dépôt `blindage-en` (https://github.com/max656128-star/blindage-en). Les deux dépôts doivent rester identiques, point par point : toute modification ici doit être reportée là-bas, traduite.
 
 ## Règles
 

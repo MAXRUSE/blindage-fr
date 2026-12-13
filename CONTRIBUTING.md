@@ -18,7 +18,7 @@ Merci ! Blindage n'est utile que s'il est **juste**. Une vérification fausse ou
 | améliorer le rapport | `skills/blindage/templates/rapport-audit.md` |
 | ajouter un exemple de code | `skills/blindage/examples/` (sans dépendance si possible, avec un README) |
 | ajouter une intégration (autre IA) | `skills/blindage/integrations/` |
-| traduire | `skills/blindage/modules/en/` (nouveau dossier) |
+| la version anglaise | dépôt [blindage-en](https://github.com/max656128-star/blindage-en) : chaque changement doit être fait dans les deux dépôts |
 
 Si tu changes le nombre de vérifications, mets à jour les compteurs du README (badge et tableau).
 

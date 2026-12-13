@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🛡️ Blindage
+# 🛡️ Blindage (French version)
 
 **Sécurise et fiabilise ton site en une seule commande.**
 Ton IA audite tout le projet, corrige ce qui peut l'être, puis te rend un rapport clair.
@@ -11,7 +11,7 @@ Ton IA audite tout le projet, corrige ce qui peut l'être, puis te rend un rappo
 [![95 vérifications](https://img.shields.io/badge/v%C3%A9rifications-95-2ea44f)](skills/blindage/CHECKLIST.md)
 [![PRs bienvenues](https://img.shields.io/badge/PRs-bienvenues-brightgreen.svg)](CONTRIBUTING.md)
 
-**Français** · [English](README.en.md)
+**Français** · [English version](https://github.com/max656128-star/blindage-en)
 
 </div>
 

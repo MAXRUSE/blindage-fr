@@ -12,4 +12,4 @@ labels: enhancement
 
 **Source officielle** (lien) :
 
-**Module concerné** : sécurité / Stripe / Cloudflare / RGPD / UX / créer un site
+**Module concerné** : sécurité / Stripe / Cloudflare / RGPD / UX / créer un site / design / animations / textes

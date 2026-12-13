@@ -39,7 +39,7 @@ Avant de commencer : repère **toutes** les routes qui créent un paiement, reç
 **Chercher** : webhook sans vérification de signature, corps relu après `JSON.parse` (la signature se calcule sur le **corps brut**), traitement qui peut s'exécuter deux fois, appels `POST` à Stripe sans clé d'idempotence.
 
 **Corriger**
-1. **Signature HMAC** : vérifier l'en-tête `Stripe-Signature` sur le corps **brut**, avec le secret `whsec_…`, comparaison en temps constant, et rejet si l'horodatage a plus de 5 minutes. SDK : `stripe.webhooks.constructEvent(rawBody, sig, secret)` en Node, `constructEventAsync` sur Workers/Deno/Edge. Sans SDK : voir `examples/stripe/webhook.js`.
+1. **Signature HMAC** : vérifier l'en-tête `Stripe-Signature` sur le corps **brut**, avec le secret `whsec_…`, comparaison en temps constant, et rejet si l'horodatage a plus de 5 minutes. SDK : `stripe.webhooks.constructEvent(rawBody, sig, secret)` en Node, `constructEventAsync` sur Workers/Deno/Edge. Sans SDK : voir `examples/stripe/stripe.js`.
 2. **Dédoublonnage atomique** : Stripe peut livrer le même événement plusieurs fois, parfois en parallèle. Avant de traiter, **réserver** `event.id` de façon atomique (clé primaire unique en base, `INSERT … ON CONFLICT DO NOTHING`, Durable Object, transaction) :
    - déjà `done` → répondre `200` sans rien refaire ;
    - `processing` récent → répondre `409` (Stripe réessaiera) ;
