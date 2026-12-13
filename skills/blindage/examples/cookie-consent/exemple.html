@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exemple — bandeau cookies Blindage</title>
+  <link rel="stylesheet" href="consent.css">
+  <script src="consent.js" defer></script>
+
+  <!-- Script de mesure BLOQUÉ tant que la catégorie "analytics" n'est pas acceptée :
+       type="text/plain" + data-consent. Le bandeau le réactive après consentement. -->
+  <script type="text/plain" data-consent="analytics">
+    console.log('Mesure d’audience chargée après consentement');
+  </script>
+  <!-- Script externe : même principe, garde l'attribut src.
+  <script type="text/plain" data-consent="analytics" src="https://outil-de-mesure.example/script.js" async></script>
+  -->
+</head>
+<body>
+  <main id="contenu">
+    <h1>Page d'exemple</h1>
+  </main>
+  <footer>
+    <a href="#" data-cookie-settings>Gérer les cookies</a>
+  </footer>
+</body>
+</html>

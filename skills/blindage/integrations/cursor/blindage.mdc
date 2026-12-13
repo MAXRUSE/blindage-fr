@@ -1,0 +1,12 @@
+---
+description: Audit et correction complète du site (sécurité, Stripe, Cloudflare, RGPD, UX) avec rapport final. À utiliser quand on demande de sécuriser, auditer, blinder ou mettre en conformité le projet.
+alwaysApply: false
+---
+
+Quand l'utilisateur demande un audit, de sécuriser, de « blinder » ou de mettre en conformité ce projet :
+
+1. Lis `.blindage/SKILL.md` en entier.
+2. Applique son déroulé, étape par étape, en lisant chaque module de `.blindage/modules/` au moment de le traiter.
+3. Termine par `BLINDAGE-RAPPORT.md` à la racine, à partir de `.blindage/templates/rapport-audit.md`.
+
+Ne jamais afficher de secret. Demander avant toute action irréversible (historique git, suppression, déploiement).
