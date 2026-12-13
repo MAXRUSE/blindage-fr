@@ -27,7 +27,7 @@ Blindage gives your AI agent (Claude Code, Cursor, Copilot, Codex…) a complete
 ### Claude Code
 
 ```
-/plugin marketplace add OWNER/blindage
+/plugin marketplace add max656128-star/blindage
 /plugin install blindage@blindage
 ```
 
@@ -37,7 +37,7 @@ Then say **"Harden my site with Blindage"** (or type `/blindage:blindage`).
 <summary>Manual install (no plugin)</summary>
 
 ```bash
-git clone --depth 1 https://github.com/OWNER/blindage.git
+git clone --depth 1 https://github.com/max656128-star/blindage.git
 cp -r blindage/skills/blindage ~/.claude/skills/
 ```
 
@@ -49,7 +49,7 @@ Then run `/blindage` in Claude Code.
 Open your project, switch your AI to **agent mode**, and paste this one prompt:
 
 ```text
-Run `npx --yes degit OWNER/blindage/skills/blindage .blindage` at the project root,
+Run `npx --yes degit max656128-star/blindage/skills/blindage .blindage` at the project root,
 then read `.blindage/SKILL.md` and apply it fully to this project.
 Write the final report in English.
 ```
@@ -81,7 +81,7 @@ Not legal advice, not a penetration test. It is a guided code-and-config audit r
 ## 🏷️ Badge
 
 ```markdown
-[![Hardened with Blindage](https://img.shields.io/badge/hardened%20with-Blindage-2ea44f)](https://github.com/OWNER/blindage)
+[![Hardened with Blindage](https://img.shields.io/badge/hardened%20with-Blindage-2ea44f)](https://github.com/max656128-star/blindage)
 ```
 
 ## License

@@ -1,6 +1,6 @@
 # Rapport Blindage — [nom du projet]
 
-> Généré par [Blindage](https://github.com/OWNER/blindage) le [AAAA-MM-JJ].
+> Généré par [Blindage](https://github.com/max656128-star/blindage) le [AAAA-MM-JJ].
 > Ce rapport ne contient aucun secret. Ce n'est pas un avis juridique.
 
 ## En bref
