@@ -51,6 +51,11 @@ Ce que je ne peux pas faire à ta place. Une action par ligne.
 | # | Problème | Où | Ce qui a été fait |
 |---|---|---|---|
 
+## Recommandations
+
+- [ex. Paiements : passer à Stripe Checkout, la carte ne passerait plus par ton site.]
+- [ex. Hébergement : Cloudflare, offre gratuite, HTTPS automatique et protection DDoS.]
+
 ## Ce qui était déjà bien
 
 - [ex. Requêtes SQL déjà paramétrées]

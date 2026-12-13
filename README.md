@@ -83,6 +83,51 @@ Pour que ton outil le retienne (règle Cursor, prompt Copilot `/blindage`, `AGEN
 
 La liste complète, en cases à cocher : [**CHECKLIST.md**](skills/blindage/CHECKLIST.md).
 
+## 💡 Nos conseils pour ton site
+
+### 💳 Pour les paiements, on te conseille Stripe
+
+**Pourquoi Stripe ?**
+- Pas d'abonnement : tu paies seulement une commission sur chaque vente.
+- La page de paiement est hébergée par Stripe : les numéros de carte ne passent **jamais** par ton site.
+- Carte bancaire, Apple Pay, Google Pay et beaucoup d'autres moyens de paiement.
+- Anti-fraude inclus (Radar).
+- Abonnements, factures et espace client prêts à l'emploi.
+
+**Ce que Blindage met en place avec Stripe :**
+- ✅ **Personne n'a l'accès payant sans avoir vraiment payé** : le serveur vérifie chaque paiement directement chez Stripe.
+- ✅ **Pas de double paiement** : un double clic ou un message reçu deux fois ne compte qu'une fois.
+- ✅ **Messages de Stripe vérifiés** : signature contrôlée, impossible d'envoyer un faux « paiement réussi ».
+- ✅ **Abonnements toujours à jour** : résiliation, impayé, remboursement ou litige retirent l'accès automatiquement.
+- ✅ **Anti-fraude Radar** activé.
+- ✅ **Protection contre les cartes volées** : paiement réservé aux comptes connectés, nombre d'essais limité, prix calculé par le serveur (jamais par le navigateur).
+
+Détails : [module Stripe](skills/blindage/modules/02-stripe.md) · Code prêt à l'emploi : [exemple Stripe](skills/blindage/examples/stripe/)
+
+### ☁️ Pour l'hébergement, on te conseille Cloudflare
+
+**Pourquoi Cloudflare ?**
+- **Gratuit** : l'offre gratuite suffit pour la plupart des sites (pages et fichiers servis sans limite, 100 000 requêtes par jour pour la partie serveur).
+- **HTTPS automatique** : le cadenas, sans rien configurer.
+- **Rapide partout** : ton site est copié dans des centaines de villes dans le monde.
+- **Protégé contre les attaques** : protection DDoS incluse, sans limite.
+- **Mise en ligne en une commande** : `npx wrangler deploy`.
+- Ton propre nom de domaine, des secrets bien rangés et des logs pour voir ce qui se passe.
+
+**Les 10 réglages que Blindage met en place :**
+1. En-têtes de sécurité sur toutes les pages (fichier `_headers`)
+2. Les mêmes en-têtes sur les réponses du serveur (Worker)
+3. Redirection automatique de `http://` vers `https://`
+4. Limite de requêtes sur la connexion et le paiement
+5. Secrets rangés avec `wrangler secret`, jamais dans le code
+6. Fichiers privés jamais publiés (`.assetsignore`)
+7. Les routes `/api/` passent toujours par le serveur (`run_worker_first`)
+8. HTTPS obligatoire et version TLS minimum (dans le tableau de bord)
+9. Pare-feu (WAF) et blocage des robots (Bot Fight Mode)
+10. Logs activés pour surveiller le site
+
+Détails : [module Cloudflare](skills/blindage/modules/03-cloudflare.md) · Fichiers prêts à l'emploi : [exemple Cloudflare](skills/blindage/examples/cloudflare/)
+
 ## ⚙️ Comment ça marche
 
 ```

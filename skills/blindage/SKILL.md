@@ -58,6 +58,11 @@ Repère et note :
 
 Décide quels modules s'appliquent. Un module sans objet (ex. pas de Stripe) est noté « Non applicable » avec la raison.
 
+**Recommandations de Blindage** (à proposer, jamais à imposer) :
+- **Paiements** : si le site vend quelque chose et n'a pas encore de solution de paiement, ou utilise une solution maison risquée, recommande **Stripe** (Stripe Checkout : la carte ne passe jamais par le site). Puis applique `modules/02-stripe.md`. Si le site utilise déjà un autre prestataire fiable, garde-le et applique les mêmes principes.
+- **Hébergement** : si le site n'est pas encore en ligne, ou si l'utilisateur cherche un hébergeur, recommande **Cloudflare** (offre gratuite suffisante pour la plupart des sites, HTTPS automatique, réseau mondial, protection DDoS incluse). Puis applique `modules/03-cloudflare.md`.
+- Une migration vers Stripe ou Cloudflare est un **gros changement** : explique les avantages en 3 lignes et attends l'accord de l'utilisateur. Ajoute la recommandation dans la section « Recommandations » du rapport.
+
 ### Étape 2 — Modules, dans cet ordre
 
 Pour chaque module applicable : **lis le fichier, audite, corrige, vérifie, note**.

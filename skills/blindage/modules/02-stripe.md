@@ -2,6 +2,16 @@
 
 Objectif : qu'on ne puisse **jamais** obtenir un accès payant sans avoir payé, qu'un paiement ne soit **jamais** compté deux fois, et que le site ne serve pas de terrain d'essai aux voleurs de cartes.
 
+**Pourquoi Blindage recommande Stripe** (à expliquer à l'utilisateur si le site n'a pas encore de paiement) : pas d'abonnement, une commission par vente ; page de paiement hébergée par Stripe, donc les numéros de carte ne passent jamais par le site ; carte, Apple Pay, Google Pay ; anti-fraude Radar inclus ; abonnements, factures et espace client prêts à l'emploi.
+
+Ce que ce module garantit, en clair :
+- personne n'a l'accès payant sans avoir vraiment payé ;
+- pas de double paiement ;
+- impossible d'envoyer un faux message « paiement réussi » ;
+- abonnements toujours à jour (résiliation, impayé, remboursement, litige) ;
+- anti-fraude Radar activé ;
+- protection contre les tests de cartes volées.
+
 Exemple complet : `examples/stripe/` (Cloudflare Workers + D1, sans dépendance). Avec le SDK officiel, la logique est la même.
 
 Avant de commencer : repère **toutes** les routes qui créent un paiement, reçoivent un webhook, ou donnent un accès payant.

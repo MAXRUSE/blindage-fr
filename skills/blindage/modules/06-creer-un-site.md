@@ -20,7 +20,9 @@ Pose ces questions, une par une :
 | Application avec comptes et données | Un framework complet (Next.js, SvelteKit, Nuxt, Django, Laravel) + une auth éprouvée |
 | Paiements | Stripe Checkout (page hébergée par Stripe : moins de risques que de gérer la carte soi-même) |
 
-Hébergement : Cloudflare (Workers/Pages), Netlify ou Vercel ont tous HTTPS automatique et une offre gratuite pour démarrer.
+Hébergement : Blindage recommande **Cloudflare** (offre gratuite suffisante pour la plupart des sites, HTTPS automatique, réseau mondial, protection DDoS incluse ; voir `modules/03-cloudflare.md`). Netlify ou Vercel sont aussi possibles.
+
+Paiements : Blindage recommande **Stripe** (voir `modules/02-stripe.md`).
 
 Explique ton choix en une phrase et attends l'accord.
 

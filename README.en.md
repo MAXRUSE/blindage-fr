@@ -70,6 +70,26 @@ Persistent integrations (Cursor rule, Copilot `/blindage` prompt file, `AGENTS.m
 | 8. Animations | 8 | smooth, purposeful motion, no layout shift, mobile polish |
 | 9. Copy | 6 | natural website copy without AI writing tics |
 
+## 💡 Our recommendations
+
+### 💳 Payments: we recommend Stripe
+
+No monthly fee (a fee per sale), a payment page hosted by Stripe so card numbers never touch your site, cards, Apple Pay and Google Pay, built-in fraud protection (Radar), and ready-made subscriptions and customer portal.
+
+What Blindage sets up:
+- ✅ Nobody gets paid access without actually paying (every payment is checked with Stripe by the server)
+- ✅ No double charges (a double click or a repeated message only counts once)
+- ✅ Stripe messages are signature-checked: no fake "payment succeeded"
+- ✅ Subscriptions always in sync (cancellation, failed payment, refund, dispute)
+- ✅ Radar anti-fraud enabled
+- ✅ Card-testing protection (logged-in users only, limited attempts, server-side prices)
+
+### ☁️ Hosting: we recommend Cloudflare
+
+Free plan that is enough for most sites (unlimited static pages and files, 100,000 Worker requests per day), automatic HTTPS, a global network, built-in DDoS protection, and one-command deploys (`npx wrangler deploy`).
+
+The 10 settings Blindage applies: security headers on pages (`_headers`) and on Worker responses, HTTP → HTTPS redirect, rate limiting on login and payment, secrets via `wrangler secret`, private files never published (`.assetsignore`), `/api/` always handled by the Worker (`run_worker_first`), Always Use HTTPS and minimum TLS, WAF and Bot Fight Mode, logs enabled.
+
 ## ⚙️ Ground rules for the AI
 
 - 🔒 Never print a secret; never type a password for you.

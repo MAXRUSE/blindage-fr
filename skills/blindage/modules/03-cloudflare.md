@@ -2,6 +2,8 @@
 
 Pour les sites sur **Cloudflare Workers** (avec Static Assets) ou **Pages**. Fichiers concernés : `wrangler.jsonc` / `wrangler.toml`, `_headers`, `_redirects`, `.assetsignore`, le script du Worker.
 
+**Pourquoi Blindage recommande Cloudflare** (à expliquer à l'utilisateur s'il cherche un hébergeur) : offre gratuite suffisante pour la plupart des sites (pages et fichiers statiques servis sans limite, 100 000 requêtes par jour pour le Worker) ; HTTPS automatique ; site servi depuis des centaines de villes dans le monde ; protection DDoS incluse ; mise en ligne en une commande (`npx wrangler deploy`) ; nom de domaine personnel, secrets et logs intégrés. Les limites de l'offre gratuite peuvent évoluer : renvoie l'utilisateur vers la page des tarifs de Cloudflare pour les chiffres à jour.
+
 Exemples prêts à adapter : `examples/cloudflare/`.
 
 Certains réglages se font dans le **tableau de bord** Cloudflare : tu ne peux pas les faire toi-même. Mets-les dans « Actions pour toi » avec le chemin exact.
