@@ -179,6 +179,49 @@ Redirection 301 de `http://` vers `https://` (hébergeur ou code), HSTS (§14), 
 
 **Vérifier** : plus aucune vulnérabilité **haute** ou **critique** corrigible ; les restantes sont listées dans le rapport avec la raison.
 
-## 22. Audit final
+## 22. Nombre d'essais de mot de passe limité (anti force brute)
 
-Avant le rapport : relis les points 1 à 21, relance build/tests, refais la recherche de secrets. Chaque problème doit avoir une ligne dans le rapport.
+Sans limite, un robot peut essayer des milliers de mots de passe sur un compte jusqu'à trouver le bon.
+
+**Chercher** : route de connexion (et de vérification de code 2FA, de code promo, de PIN) qui accepte un nombre illimité d'essais ; limite seulement par IP (contournée en changeant d'IP) ; aucun compteur d'échecs par compte.
+
+**Corriger** — les deux limites ensemble :
+1. **Par IP** : ex. 10 essais par minute (§13).
+2. **Par compte** : compteur d'échecs stocké côté serveur (base, Durable Object, Redis), **pas** dans un cookie ni dans le navigateur.
+   - Après **5 échecs** : blocage temporaire du compte, avec une attente qui augmente (ex. 1 min, puis 5 min, puis 15 min, puis 1 h).
+   - Pendant le blocage, refuser même le **bon** mot de passe, avec un message neutre : « Trop de tentatives. Réessaie dans X minutes. »
+   - Remise à zéro du compteur après une connexion réussie.
+   - Pas de blocage définitif automatique : sinon un attaquant peut bloquer le compte de n'importe qui. Le vrai propriétaire doit pouvoir se débloquer par email (lien de réinitialisation, §7).
+3. Optionnel : CAPTCHA respectueux (Cloudflare Turnstile) après 3 échecs ; email au propriétaire après un blocage (« Quelqu'un a essayé de se connecter à ton compte »).
+4. Journaliser chaque blocage (§19).
+
+Applique la même règle aux codes courts : codes 2FA, codes reçus par email ou SMS (ex. 5 essais par code, puis le code est annulé).
+
+**Vérifier** : 6 mauvais mots de passe d'affilée sur un compte → le 6e essai et le bon mot de passe juste après sont refusés avec une attente ; après l'attente, la connexion marche.
+
+## 23. Expiration des comptes et des sessions
+
+Un compte ou une session qui vit pour toujours est une porte qui reste ouverte.
+
+**Chercher** : sessions sans date de fin, « rester connecté » infini, jetons d'API sans expiration, comptes inactifs depuis des années, comptes d'essai ou d'invités jamais fermés.
+
+**Corriger**
+1. **Sessions** — deux durées, vérifiées **côté serveur** (pas seulement la durée du cookie) :
+   - inactivité : ex. 30 minutes pour l'admin, quelques jours pour un utilisateur ;
+   - durée maximale absolue : ex. 30 jours, même si la personne est active ; ensuite, reconnexion obligatoire.
+   - Toutes les sessions sont coupées quand le mot de passe change ; bouton « Me déconnecter partout ».
+2. **Jetons d'API et liens d'invitation** : date d'expiration obligatoire, révocables.
+3. **Comptes inactifs** : enregistrer la date de dernière connexion (`last_login_at`). Choisir une durée avec l'utilisateur (ex. 2 ou 3 ans sans connexion) :
+   - email de prévenance 30 jours avant ;
+   - puis suppression ou anonymisation du compte (et résiliation de l'abonnement éventuel) ;
+   - à faire par une tâche planifiée (cron, `Cron Trigger` Cloudflare).
+   - Écrire cette durée dans la politique de confidentialité (module 04 §3).
+4. **Comptes temporaires** (essai, invité, prestataire) : date de fin enregistrée dès la création ; accès coupé automatiquement à cette date.
+
+Ne supprime **aucun** compte existant pendant l'audit : mets en place le mécanisme, et demande à l'utilisateur la durée et la date de mise en route.
+
+**Vérifier** : une session plus vieille que la durée maximale est refusée côté serveur ; un compte de test avec `last_login_at` ancien est bien repéré par la tâche planifiée.
+
+## 24. Audit final
+
+Avant le rapport : relis les points 1 à 23, relance build/tests, refais la recherche de secrets. Chaque problème doit avoir une ligne dans le rapport.

@@ -19,6 +19,8 @@ Chaque ligne applicable doit finir en **OK**, **Corrigé**, **À faire par toi**
 - [ ] Protection CSRF sur les actions qui modifient des données
 - [ ] Routes admin vérifiées côté serveur
 - [ ] Limite de requêtes sur connexion, inscription, réinitialisation, formulaires, paiement
+- [ ] Nombre d'essais de mot de passe limité par compte (blocage temporaire progressif)
+- [ ] Expiration des sessions (inactivité + durée maximale) et des comptes inactifs ou temporaires
 - [ ] En-têtes de sécurité sur pages, fichiers et API
 - [ ] CORS restreint
 - [ ] HTTPS imposé, pas de contenu mixte
