@@ -1,6 +1,8 @@
 {
-  "name": "blindage",
-  "owner": { "name": "Blindage" },
+  "name": "blindage-fr",
+  "owner": {
+    "name": "Blindage"
+  },
   "metadata": {
     "description": "Blindage : sécurise et fiabilise ton site en une commande.",
     "version": "1.3.0"

@@ -33,8 +33,8 @@ Tu as construit ton site avec une IA. Il marche. Mais :
 Dans Claude Code, tape ces deux commandes :
 
 ```
-/plugin marketplace add max656128-star/blindage
-/plugin install blindage@blindage
+/plugin marketplace add max656128-star/blindage-fr
+/plugin install blindage@blindage-fr
 ```
 
 Puis dis simplement : **« Blinde mon site »** (ou tape `/blindage:blindage`).
@@ -43,11 +43,11 @@ Puis dis simplement : **« Blinde mon site »** (ou tape `/blindage:blindage`).
 <summary>Sans plugin : installation manuelle du skill</summary>
 
 ```bash
-git clone --depth 1 https://github.com/max656128-star/blindage.git
-cp -r blindage/skills/blindage ~/.claude/skills/
+git clone --depth 1 https://github.com/max656128-star/blindage-fr.git
+cp -r blindage-fr/skills/blindage ~/.claude/skills/
 ```
 
-Sous Windows (PowerShell) : `Copy-Item -Recurse blindage\skills\blindage $HOME\.claude\skills\`
+Sous Windows (PowerShell) : `Copy-Item -Recurse blindage-fr\skills\blindage $HOME\.claude\skills\`
 
 Ensuite, dans Claude Code : `/blindage`.
 </details>
@@ -57,13 +57,13 @@ Ensuite, dans Claude Code : `/blindage`.
 Pour Cursor, GitHub Copilot, Codex, Windsurf, Gemini CLI… : ouvre ton projet, passe ton IA en **mode agent**, et colle **ce seul prompt** :
 
 ```text
-Exécute `npx --yes degit max656128-star/blindage/skills/blindage .blindage` à la racine du projet,
+Exécute `npx --yes degit max656128-star/blindage-fr/skills/blindage .blindage` à la racine du projet,
 puis lis `.blindage/SKILL.md` et applique-le en entier à ce projet.
 À la fin, donne-moi le rapport BLINDAGE-RAPPORT.md.
 ```
 
 Pas de Node.js ? Remplace la première ligne par :
-`git clone --depth 1 https://github.com/max656128-star/blindage.git .blindage-src` puis copie `.blindage-src/skills/blindage` vers `.blindage`.
+`git clone --depth 1 https://github.com/max656128-star/blindage-fr.git .blindage-src` puis copie `.blindage-src/skills/blindage` vers `.blindage`.
 
 Pour que ton outil le retienne (règle Cursor, prompt Copilot `/blindage`, `AGENTS.md`) : voir [`skills/blindage/integrations/`](skills/blindage/integrations/).
 
@@ -190,10 +190,10 @@ Tu peux aussi utiliser un module seul : « Applique seulement le module Stripe d
 
 Ton site est passé par Blindage ? Ajoute ce badge à ton README :
 
-[![Blindé avec Blindage](https://img.shields.io/badge/blind%C3%A9%20avec-Blindage-2ea44f)](https://github.com/max656128-star/blindage)
+[![Blindé avec Blindage](https://img.shields.io/badge/blind%C3%A9%20avec-Blindage-2ea44f)](https://github.com/max656128-star/blindage-fr)
 
 ```markdown
-[![Blindé avec Blindage](https://img.shields.io/badge/blind%C3%A9%20avec-Blindage-2ea44f)](https://github.com/max656128-star/blindage)
+[![Blindé avec Blindage](https://img.shields.io/badge/blind%C3%A9%20avec-Blindage-2ea44f)](https://github.com/max656128-star/blindage-fr)
 ```
 
 ## ❓ Questions fréquentes
