@@ -29,6 +29,11 @@ Chaque ligne applicable doit finir en **OK**, **Corrigé**, **À faire par toi**
 - [ ] Activités suspectes journalisées, sans données sensibles
 - [ ] Aucun fichier sensible servi publiquement
 - [ ] Dépendances vulnérables corrigées, paquets inutiles retirés
+- [ ] Valeurs absurdes refusées (quantité négative, prix, montants), total recalculé par le serveur
+- [ ] Codes promo vérifiés côté serveur, limités et non cumulables
+- [ ] Injection de prompt bloquée (si le site utilise une IA)
+- [ ] Base de données et stockage inaccessibles sans connexion
+- [ ] Attaque simulée (14 tests) : tout est bloqué
 
 ## 2. Paiements Stripe — `modules/02-stripe.md`
 

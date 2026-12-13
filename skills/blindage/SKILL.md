@@ -93,7 +93,8 @@ Gravités :
 
 1. Relance build, tests, linter. Note les résultats exacts.
 2. Refais une recherche rapide de secrets dans le code (motifs du module 01) pour confirmer qu'il n'en reste pas.
-3. Coche `CHECKLIST.md` mentalement : chaque ligne applicable doit être « OK », « Corrigé », « À faire par toi » ou « Non applicable ».
+3. Lance l'**attaque simulée** (module 01 §28) sur l'environnement local ou de test, et note le résultat de chaque test dans le rapport.
+4. Coche `CHECKLIST.md` mentalement : chaque ligne applicable doit être « OK », « Corrigé », « À faire par toi » ou « Non applicable ».
 
 ### Étape 4 — Rapport
 

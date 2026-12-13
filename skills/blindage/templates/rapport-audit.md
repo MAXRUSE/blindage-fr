@@ -51,6 +51,12 @@ Ce que je ne peux pas faire à ta place. Une action par ligne.
 | # | Problème | Où | Ce qui a été fait |
 |---|---|---|---|
 
+## Attaque simulée
+
+| # | Test | Résultat |
+|---|---|---|
+| 1 | [ex. Ouvrir /admin sans être admin] | [bloqué / faille corrigée] |
+
 ## Recommandations
 
 - [ex. Paiements : passer à Stripe Checkout, la carte ne passerait plus par ton site.]

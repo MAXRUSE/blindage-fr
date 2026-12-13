@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "Blindage : sécurise et fiabilise ton site en une commande.",
-    "version": "1.3.0"
+    "version": "1.4.0"
   },
   "plugins": [
     {
       "name": "blindage",
       "source": "./",
       "description": "Audite, corrige et documente un site en une passe : sécurité, Stripe, Cloudflare, RGPD, UX, design, animations, textes. Rapport final inclus.",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "category": "security"
     }
   ]

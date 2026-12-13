@@ -8,7 +8,7 @@ Ton IA audite tout le projet, corrige ce qui peut l'être, puis te rend un rappo
 [![Licence MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
 [![Plugin Claude Code](https://img.shields.io/badge/Claude%20Code-plugin-d97757)](#claude-code)
 [![Cursor · Copilot · Codex](https://img.shields.io/badge/Cursor%20%C2%B7%20Copilot%20%C2%B7%20Codex-compatible-555)](#nimporte-quelle-ia)
-[![95 vérifications](https://img.shields.io/badge/v%C3%A9rifications-95-2ea44f)](skills/blindage/CHECKLIST.md)
+[![100 vérifications](https://img.shields.io/badge/v%C3%A9rifications-100-2ea44f)](skills/blindage/CHECKLIST.md)
 [![PRs bienvenues](https://img.shields.io/badge/PRs-bienvenues-brightgreen.svg)](CONTRIBUTING.md)
 
 **Français** · [English version](https://github.com/max656128-star/blindage-en)
@@ -24,7 +24,7 @@ Tu as construit ton site avec une IA. Il marche. Mais :
 - ton Google Analytics se lance peut-être avant le bandeau cookies ;
 - et tes mots de passe sont peut-être hachés avec un simple SHA-256.
 
-**Blindage** donne à ton IA (Claude Code, Cursor, Copilot, Codex…) une méthode complète : **95 vérifications** en 8 modules, des corrections concrètes, du code d'exemple éprouvé et un modèle de rapport. Sécurité, paiements, RGPD, mais aussi **design, animations et textes** : ton site devient solide **et** beau. Une commande, elle fait le reste.
+**Blindage** donne à ton IA (Claude Code, Cursor, Copilot, Codex…) une méthode complète : **100 vérifications** en 8 modules, des corrections concrètes, du code d'exemple éprouvé et un modèle de rapport. Sécurité, paiements, RGPD, mais aussi **design, animations et textes** : ton site devient solide **et** beau. Une commande, elle fait le reste.
 
 ## ⚡ Démarrage
 
@@ -71,7 +71,7 @@ Pour que ton outil le retienne (règle Cursor, prompt Copilot `/blindage`, `AGEN
 
 | Module | Points | Exemples |
 |---|---|---|
-| [**1. Sécurité applicative**](skills/blindage/modules/01-securite.md) | 25 | secrets dans le code et dans **l'historique git** (puis révocation), vraie authentification, mots de passe hachés, **essais de mot de passe limités**, **expiration des comptes et sessions**, XSS, CSRF, injection SQL, routes admin, limite de requêtes, CORS, en-têtes, cookies de session, liens de réinitialisation, envois de fichiers, mode debug, dépendances vulnérables, fichiers exposés, journal des activités suspectes |
+| [**1. Sécurité applicative**](skills/blindage/modules/01-securite.md) | 30 | secrets dans le code et dans **l'historique git** (puis révocation), vraie authentification, mots de passe hachés, **essais de mot de passe limités**, **expiration des comptes et sessions**, XSS, CSRF, injection SQL, routes admin, limite de requêtes, CORS, en-têtes, cookies de session, liens de réinitialisation, envois de fichiers, mode debug, dépendances vulnérables, fichiers exposés, journal des activités suspectes, **valeurs absurdes**, **codes promo**, **injection de prompt (IA)**, **base de données exposée**, **attaque simulée en 14 tests** |
 | [**2. Paiements Stripe**](skills/blindage/modules/02-stripe.md) | 6 | paiement vérifié côté serveur, webhooks signés et dédoublonnés, idempotence, abonnements synchronisés, Radar, anti card testing |
 | [**3. Cloudflare**](skills/blindage/modules/03-cloudflare.md) | 10 | `_headers`, en-têtes dans le Worker, HTTPS, rate limiting, `wrangler secret`, `.assetsignore`, `run_worker_first`, TLS, WAF / Bot Fight Mode, observabilité |
 | [**4. RGPD / France-UE**](skills/blindage/modules/04-rgpd.md) | 10 | vrai consentement cookies, durées de conservation, droit à l'effacement, confidentialité, CGU/CGV, cookies, remboursement, mentions légales, accessibilité |
@@ -166,7 +166,7 @@ Les règles que l'IA doit suivre :
 ```
 skills/blindage/
 ├── SKILL.md                 ← le prompt tout-en-un (point d'entrée)
-├── CHECKLIST.md             ← 95 vérifications à cocher
+├── CHECKLIST.md             ← 100 vérifications à cocher
 ├── modules/                 ← un fichier par thème (01 à 09)
 ├── templates/
 │   ├── rapport-audit.md     ← modèle du rapport final
