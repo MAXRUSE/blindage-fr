@@ -8,7 +8,7 @@ Ton IA audite tout le projet, corrige ce qui peut l'être, puis te rend un rappo
 [![Licence MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
 [![Plugin Claude Code](https://img.shields.io/badge/Claude%20Code-plugin-d97757)](#claude-code)
 [![Cursor · Copilot · Codex](https://img.shields.io/badge/Cursor%20%C2%B7%20Copilot%20%C2%B7%20Codex-compatible-555)](#nimporte-quelle-ia)
-[![71 vérifications](https://img.shields.io/badge/v%C3%A9rifications-71-2ea44f)](skills/blindage/CHECKLIST.md)
+[![95 vérifications](https://img.shields.io/badge/v%C3%A9rifications-95-2ea44f)](skills/blindage/CHECKLIST.md)
 [![PRs bienvenues](https://img.shields.io/badge/PRs-bienvenues-brightgreen.svg)](CONTRIBUTING.md)
 
 **Français** · [English](README.en.md)
@@ -24,7 +24,7 @@ Tu as construit ton site avec une IA. Il marche. Mais :
 - ton Google Analytics se lance peut-être avant le bandeau cookies ;
 - et tes mots de passe sont peut-être hachés avec un simple SHA-256.
 
-**Blindage** donne à ton IA (Claude Code, Cursor, Copilot, Codex…) une méthode complète : **71 vérifications** en 5 modules, des corrections concrètes, du code d'exemple éprouvé et un modèle de rapport. Une commande, elle fait le reste.
+**Blindage** donne à ton IA (Claude Code, Cursor, Copilot, Codex…) une méthode complète : **95 vérifications** en 8 modules, des corrections concrètes, du code d'exemple éprouvé et un modèle de rapport. Sécurité, paiements, RGPD, mais aussi **design, animations et textes** : ton site devient solide **et** beau. Une commande, elle fait le reste.
 
 ## ⚡ Démarrage
 
@@ -77,6 +77,9 @@ Pour que ton outil le retienne (règle Cursor, prompt Copilot `/blindage`, `AGEN
 | [**4. RGPD / France-UE**](skills/blindage/modules/04-rgpd.md) | 10 | vrai consentement cookies, durées de conservation, droit à l'effacement, confidentialité, CGU/CGV, cookies, remboursement, mentions légales, accessibilité |
 | [**5. Qualité / UX**](skills/blindage/modules/05-ux.md) | 20 | mode sombre, recherche, menu mobile, lien d'évitement, afficher le mot de passe, FAQ dépliable, messages d'erreur, confirmations… |
 | [**6. Créer un site**](skills/blindage/modules/06-creer-un-site.md) | guide | démarrer un projet propre, étape par étape |
+| [**7. Design**](skills/blindage/modules/07-design.md) | 10 | une vraie personnalité visuelle, fin du look « fait par une IA », espacements, couleurs, polices |
+| [**8. Animations**](skills/blindage/modules/08-animations.md) | 8 | mouvements fluides et utiles, rien qui saute au chargement, finitions mobile |
+| [**9. Textes**](skills/blindage/modules/09-textes.md) | 6 | textes naturels, sans tics d’écriture IA, page d’accueil claire |
 
 La liste complète, en cases à cocher : [**CHECKLIST.md**](skills/blindage/CHECKLIST.md).
 
@@ -118,8 +121,8 @@ Les règles que l'IA doit suivre :
 ```
 skills/blindage/
 ├── SKILL.md                 ← le prompt tout-en-un (point d'entrée)
-├── CHECKLIST.md             ← 71 vérifications à cocher
-├── modules/                 ← un fichier par thème (01 à 06)
+├── CHECKLIST.md             ← 95 vérifications à cocher
+├── modules/                 ← un fichier par thème (01 à 09)
 ├── templates/
 │   ├── rapport-audit.md     ← modèle du rapport final
 │   └── legal/               ← mentions légales, confidentialité, cookies, CGU, remboursement

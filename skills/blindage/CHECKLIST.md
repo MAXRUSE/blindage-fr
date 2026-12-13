@@ -88,7 +88,40 @@ Chaque ligne applicable doit finir en **OK**, **Corrigé**, **À faire par toi**
 - [ ] FAQ dépliable
 - [ ] Bouton de contact flottant
 
-## 6. Rapport
+## 6. Design — `modules/07-design.md`
+
+- [ ] Direction définie (public, impression, référence)
+- [ ] Signes « fait par une IA » retirés
+- [ ] Échelle d'espacement unique
+- [ ] Palette courte en variables, clair et sombre
+- [ ] 2 polices maximum, hébergées localement, échelle de tailles fixe
+- [ ] Mise en page variée, une action principale par écran
+- [ ] Icônes cohérentes, images réelles et optimisées
+- [ ] Boutons avec des verbes précis
+- [ ] Tous les états des éléments présents
+- [ ] Toutes les valeurs de design en variables CSS
+
+## 7. Animations — `modules/08-animations.md`
+
+- [ ] Chaque animation a un rôle (expliquer, confirmer, faire patienter)
+- [ ] Durées sous 400 ms, fermeture plus rapide
+- [ ] Bonnes courbes, jamais `linear` pour un mouvement
+- [ ] Seulement `transform` et `opacity`
+- [ ] Animations interruptibles
+- [ ] `prefers-reduced-motion` respecté
+- [ ] Aucun contenu qui saute au chargement
+- [ ] Finitions mobile (survol, tap, `dvh`, 16 px, 44 px)
+
+## 8. Textes — `modules/09-textes.md`
+
+- [ ] Tics d'écriture IA retirés
+- [ ] Faits précis à la place des superlatifs, rien d'inventé
+- [ ] Phrases courtes, vocabulaire du métier, tutoiement ou vouvoiement constant
+- [ ] Page d'accueil : titre clair, preuve, action principale
+- [ ] Micro-textes utiles (boutons, erreurs, états vides, confirmations)
+- [ ] Ton constant sur tout le site
+
+## 9. Rapport
 
 - [ ] `BLINDAGE-RAPPORT.md` rempli, sans secret
 - [ ] « Actions pour toi » listées dans l'ordre

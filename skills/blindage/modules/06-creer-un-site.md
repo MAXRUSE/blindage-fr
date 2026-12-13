@@ -38,7 +38,7 @@ Explique ton choix en une phrase et attends l'accord.
 - Pages : accueil, contact, **mentions légales**, **politique de confidentialité** ; plus **CGU/CGV**, **remboursement** et **politique de cookies** selon le cas (modèles dans `templates/legal/`, à compléter par l'utilisateur).
 - Pied de page avec les liens légaux et « Gérer les cookies » si le site utilise des traceurs.
 - Pages 404 et 500 propres.
-- Design : une palette de 2-3 couleurs avec contrastes AA, une ou deux polices hébergées localement.
+- Design : suis `modules/07-design.md` (direction, palette, polices), `modules/08-animations.md` et `modules/09-textes.md` pour les textes.
 
 ## Étape 5 — Sécurité dès le jour 1
 

@@ -1,6 +1,6 @@
 ---
 name: blindage
-description: Audite, corrige et documente un site ou une app web en une seule passe — sécurité applicative, paiements Stripe, Cloudflare, RGPD et conformité France/UE, qualité UX — puis rend un rapport d'audit. À utiliser quand l'utilisateur demande de sécuriser, auditer, « blinder », mettre en conformité RGPD, fiabiliser ou vérifier son site avant la mise en ligne.
+description: Audite, corrige et documente un site ou une app web en une seule passe — sécurité applicative, paiements Stripe, Cloudflare, RGPD et conformité France/UE, UX, design, animations et textes — puis rend un rapport d'audit. À utiliser quand l'utilisateur demande de sécuriser, auditer, « blinder », mettre en conformité RGPD, fiabiliser, rendre plus beau ou plus pro, ou vérifier son site avant la mise en ligne.
 ---
 
 # Blindage — audit et correction complète d'un site web
@@ -17,6 +17,9 @@ Les fichiers de ce kit sont dans le même dossier que ce `SKILL.md` :
 | `modules/04-rgpd.md` | RGPD et conformité France / UE, accessibilité |
 | `modules/05-ux.md` | Qualité et UX : 20 fonctionnalités |
 | `modules/06-creer-un-site.md` | Démarrer un site proprement (si le projet est vide) |
+| `modules/07-design.md` | Design : un site avec sa propre personnalité, sans look « fait par une IA » |
+| `modules/08-animations.md` | Animations et finitions (fluidité, mobile, contenu qui saute) |
+| `modules/09-textes.md` | Textes naturels, sans tics d'écriture IA |
 | `CHECKLIST.md` | Toutes les vérifications en cases à cocher |
 | `templates/rapport-audit.md` | Modèle du rapport final |
 | `templates/legal/` | Modèles de pages légales (à compléter, jamais à inventer) |
@@ -64,6 +67,13 @@ Pour chaque module applicable : **lis le fichier, audite, corrige, vérifie, not
 3. `modules/03-cloudflare.md` — si le site est sur Cloudflare (`wrangler.toml`, `wrangler.jsonc`, `_headers`, Pages, Workers). Sinon, applique les mêmes principes à l'hébergeur réel (en-têtes, HTTPS, limites de débit, secrets).
 4. `modules/04-rgpd.md` — dès que le site a des visiteurs dans l'UE.
 5. `modules/05-ux.md` — pour tout site avec une interface.
+6. `modules/07-design.md` — pour tout site avec une interface. Propose la direction en 3 lignes et attends l'accord avant les gros changements visuels.
+7. `modules/08-animations.md` — pour tout site avec une interface.
+8. `modules/09-textes.md` — pour les textes visibles par les visiteurs.
+
+Si l'utilisateur veut seulement la sécurité, les modules 07 à 09 sont sautés. S'il veut seulement « rendre le site beau », fais 05, 07, 08 et 09.
+
+**Prouver chaque faille grave** : avant de classer un problème en **Critique** ou **Haute**, prouve-le. Suis le chemin complet : d'où vient la donnée (requête, formulaire, webhook) jusqu'à l'endroit dangereux (requête SQL, `innerHTML`, accès donné). Vérifie qu'aucune protection ne l'arrête en route (middleware, validation, framework). Si tu ne peux pas le prouver, classe-le **Moyenne** avec la mention « à confirmer ». Pas de fausse alerte dans le rapport.
 
 Pour chaque problème trouvé, note : **gravité**, **fichier:ligne**, **ce qui ne va pas**, **ce que tu as fait** (corrigé / à faire par l'utilisateur / ignoré avec raison).
 

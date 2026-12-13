@@ -18,7 +18,7 @@
 
 - Pile : [langage, framework, hébergement, base de données]
 - Branche : `blindage/audit-AAAA-MM-JJ`
-- Modules : Sécurité [fait] · Stripe [fait / non applicable] · Cloudflare [fait / non applicable] · RGPD [fait] · UX [fait]
+- Modules : Sécurité [fait] · Stripe [fait / non applicable] · Cloudflare [fait / non applicable] · RGPD [fait] · UX [fait] · Design [fait] · Animations [fait] · Textes [fait]
 
 ## Actions pour toi (dans l'ordre)
 
